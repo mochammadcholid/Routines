@@ -1,7 +1,7 @@
 {
   "name": "Routines - Ibadah, Kalender & Produktivitas",
   "short_name": "Routines",
-  "start_url": "./indeks.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#111316",
   "theme_color": "#3A4A54",
